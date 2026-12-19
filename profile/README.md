@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  Arkan Studio es un estudio independiente. Diseñamos herramientas cotidianas para Windows, rápidas y precisas,<br/>
+  Arkan Studio es un estudio independiente. Diseñamos herramientas cotidianas para Windows, rápidas y precisas,
   pensadas para respetar tu atención, tu hardware y tus datos.
 </p>
 
