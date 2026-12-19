@@ -30,8 +30,8 @@
 </p>
 
 <p align="center">
-  <a href="https://arkan-web.pages.dev/es/reproductor/"><img src="./reproductor.svg" alt="Reproductor de video, en desarrollo para Windows. Imagen sin marcos y controles que desaparecen mientras ves." width="418" /></a>
-  <a href="https://arkan-web.pages.dev/es/apps/#videollamadas"><img src="./videollamadas.svg" alt="Videollamadas, prototipo web. Salas instantáneas con minijuegos dentro, en pareja o con amigos." width="418" /></a>
+  <a href="https://arkan-web.pages.dev/es/reproductor/"><img src="./reproductor.svg" alt="Reproductor de video, en desarrollo para Windows. Imagen sin marcos y controles que desaparecen mientras ves." width="408" /></a>
+  <a href="https://arkan-web.pages.dev/es/apps/#videollamadas"><img src="./videollamadas.svg" alt="Videollamadas, prototipo web. Salas instantáneas con minijuegos dentro, en pareja o con amigos." width="408" /></a>
 </p>
 
 <br/>
